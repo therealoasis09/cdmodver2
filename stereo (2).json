@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "cdmod2:block/stereo_top",
+    "bottom": "cdmod2:block/stereo_bottom",
+    "side": "cdmod2:block/stereo_side"
+  }
+}

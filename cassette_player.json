@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "has_record=false": {
+      "model": "cdmod2:block/cassette_player"
+    },
+    "has_record=true": {
+      "model": "cdmod2:block/cassette_player_on"
+    }
+  }
+}

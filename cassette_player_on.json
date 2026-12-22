@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "cdmod2:block/cassette_player_top_on",
+    "bottom": "cdmod2:block/cassette_player_bottom",
+    "side": "cdmod2:block/cassette_player_side"
+  }
+}

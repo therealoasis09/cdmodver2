@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "has_record=false": {
+      "model": "cdmod2:block/stereo"
+    },
+    "has_record=true": {
+      "model": "cdmod2:block/stereo_on"
+    }
+  }
+}
