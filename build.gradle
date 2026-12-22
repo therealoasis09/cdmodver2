@@ -40,4 +40,4 @@ jar {
     }
 }
 
-jar.finalizeBy('reobfJar')
+jar.finalizedBy('reobfJar')
